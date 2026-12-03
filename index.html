@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zenara | زينارا — 100% Natural Beauty Care from Lebanon</title>
+  <meta name="description" content="Zenara | زينارا — 100% natural lip balms, toner and face serums, made with love in Lebanon. Add products to your bag and order on WhatsApp.">
+  <meta name="theme-color" content="#2f3a1c">
+  <link rel="icon" href="zenara-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow" data-i18n="hero.eyebrow">100% Natural · Made in Lebanon</p>
+          <h1 data-i18n-html="hero.title">Gentle, natural care <em>made with love</em></h1>
+          <p class="hero-sub" data-i18n="hero.sub">Natural products made with love for your daily beauty care — from the heart of Lebanon to your home.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="shop.html" data-i18n="hero.cta">Shop the collection</a>
+            <a class="btn btn-outline" href="#how" data-i18n="hero.cta2">How ordering works</a>
+          </div>
+          <ul class="hero-points" id="heroPoints"></ul>
+        </div>
+        <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- FEATURED CAROUSEL -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="featured.eyebrow">Our favourites</p>
+            <h2 class="section-title" data-i18n="featured.title">Featured products</h2>
+          </div>
+          <div class="carousel-nav">
+            <button class="icon-btn" id="featPrev" data-i18n-aria="carousel.prev"></button>
+            <button class="icon-btn" id="featNext" data-i18n-aria="carousel.next"></button>
+          </div>
+        </div>
+        <div class="carousel">
+          <div class="carousel-track" id="featuredTrack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRENDING SHOWCASE -->
+    <section class="section section-alt" id="trending">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="trend.eyebrow">Trending now</p>
+            <h2 class="section-title" data-i18n="trend.title">What everyone’s loving</h2>
+          </div>
+          <div class="tabs" role="tablist" id="trendTabs"></div>
+        </div>
+        <div class="grid" id="trendGrid" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- INGREDIENTS (replaces "brands") -->
+    <section class="section" id="ingredients">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow" data-i18n="ing.eyebrow">From nature</p>
+          <h2 class="section-title" data-i18n="ing.title">Shop by ingredient</h2>
+          <p class="section-sub" data-i18n="ing.sub">Simple, honest ingredients you can recognise.</p>
+        </div>
+        <div class="ing-grid" id="ingGrid"></div>
+      </div>
+    </section>
+
+    <!-- GIFT SET (replaces "pheromone set") -->
+    <section class="section" id="gift" style="padding-top:0">
+      <div class="container"><div class="gift" id="giftFeature"></div></div>
+    </section>
+
+    <!-- CATEGORIES + SHOP PREVIEW -->
+    <section class="section section-alt" id="shop-preview">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="cat.eyebrow">Categories</p>
+            <h2 class="section-title" data-i18n="cat.title">Find what your skin needs</h2>
+          </div>
+        </div>
+        <div class="cat-grid" id="catGrid"></div>
+
+        <div class="section-head" id="previewHead" style="margin-top:72px">
+          <div>
+            <p class="eyebrow" data-i18n="preview.eyebrow">The shop</p>
+            <h2 class="section-title" data-i18n="preview.title">Fresh from our workshop</h2>
+          </div>
+          <a class="btn btn-outline" href="shop.html" data-i18n="preview.all">View all products</a>
+        </div>
+        <div class="grid" id="previewGrid"></div>
+      </div>
+    </section>
+
+    <!-- HOW TO ORDER -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow" data-i18n="how.eyebrow">Simple &amp; personal</p>
+          <h2 class="section-title" data-i18n="how.title">How ordering works</h2>
+          <p class="section-sub" data-i18n="how.sub">There are no prices or online payments on this site — we confirm everything with you personally on WhatsApp.</p>
+        </div>
+        <div class="steps" id="steps"></div>
+        <div class="how-cta"><a class="btn btn-primary" href="shop.html" data-i18n="how.cta">Start your order</a></div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="section section-alt" id="story">
+      <div class="container story">
+        <div class="story-visual" id="storyVisual"></div>
+        <div class="story-body">
+          <p class="eyebrow" data-i18n="story.eyebrow">Our story</p>
+          <h2 class="section-title" data-i18n="story.title">From the heart of Lebanon to your home</h2>
+          <p data-i18n="story.p1"></p>
+          <p data-i18n="story.p2"></p>
+          <div class="story-points">
+            <div><strong data-i18n="story.k1">100%</strong><span data-i18n="story.v1">Natural ingredients</span></div>
+            <div><strong data-i18n="story.k2">Handmade</strong><span data-i18n="story.v2">In small batches</span></div>
+            <div><strong data-i18n="story.k3">Lebanon</strong><span data-i18n="story.v3">Made &amp; delivered locally</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow" data-i18n="reviews.eyebrow">Kind words</p>
+          <h2 class="section-title" data-i18n="reviews.title">What our customers say</h2>
+        </div>
+        <div class="reviews" id="reviewGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ + CONTACT -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <p class="eyebrow" data-i18n="faq.eyebrow">Questions</p>
+          <h2 class="section-title" data-i18n="faq.title">Frequently asked</h2>
+          <div class="faq" id="faqList" style="margin-top:20px"></div>
+        </div>
+        <aside class="contact-card" id="contact">
+          <h3 data-i18n="contact.title">Get in touch</h3>
+          <p data-i18n="contact.sub">Questions about a product or your order? We’re happy to help.</p>
+          <div class="contact-links" id="contactLinks"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="common.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
